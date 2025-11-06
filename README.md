@@ -2,6 +2,10 @@
 
 A simple TypeScript template for building Model Context Protocol (MCP) servers. This project provides a foundation for creating custom MCP tools that can be integrated with AI systems.
 
+<a href="https://glama.ai/mcp/servers/@ChenReuven/mcp-ts-simple-template">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@ChenReuven/mcp-ts-simple-template/badge" alt="TypeScript Simple Template MCP server" />
+</a>
+
 ## Overview
 
 This template implements a basic MCP server with a sample BMI calculator tool. It demonstrates how to:
